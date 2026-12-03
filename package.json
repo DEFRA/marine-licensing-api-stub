@@ -52,7 +52,7 @@
   },
   "devDependencies": {
     "@vitest/coverage-v8": "5.0.5",
-    "eslint": "10.13.0",
+    "eslint": "10.15.0",
     "husky": "9.1.7",
     "neostandard": "0.14.1",
     "prettier": "3.9.10",
@@ -64,6 +64,8 @@
     "fast-copy": "^4.1.2",
     "hapi-pulse": {
       "joi": "^18.3.1"
-    }
+    },
+    "minimatch": "^11.0.9",
+    "cross-spawn": "^7.1.0"
   }
 }
