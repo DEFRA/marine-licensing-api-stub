@@ -55,7 +55,6 @@
     "eslint": "10.13.0",
     "husky": "9.1.7",
     "neostandard": "0.14.1",
-    "npm-run-all": "4.1.5",
     "prettier": "3.9.10",
     "vitest": "5.0.5",
     "vitest-fetch-mock": "0.4.5"
@@ -64,6 +63,9 @@
     "brace-expansion@^1": "^1.1.21",
     "brace-expansion@^5": "^5.0.12",
     "fast-copy": "^4.1.2",
+    "hapi-pulse": {
+      "joi": "^18.3.1"
+    },
     "shell-quote": "^1.11.0"
   }
 }
